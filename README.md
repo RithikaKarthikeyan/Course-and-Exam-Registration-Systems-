@@ -1,14 +1,17 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225040343
 
+# Name: Rithika K
+
+# Date: 09/12/26
 
 # AIM:
+
 To develop the Course Reservation and Exam Registration System using Star UML
 
 # Problem Statement:
+
 1.Educational institutions face challenges in managing course registrations and exam enrollments manually, which often results in errors, inefficiencies, and student dissatisfaction.
 
 2.Students struggle with real-time access to course availability, prerequisites, time-table conflicts, and often miss deadlines or make incorrect exam registrations due to lack of system guidance.
@@ -19,16 +22,18 @@ To develop the Course Reservation and Exam Registration System using Star UML
 
 5.A combined system is needed to allow students to seamlessly register for courses and corresponding exams with real-time validation, schedule checks, seat availability, and automatic eligibility verification.
 
-6.The system must provide secure, role-based access for students, faculty, and administrators while ensuring timely notifications, analytics, and integration with academic databases for transparent and efficient academic management.
-UML DIAGRAMS
+6.The system must provide secure, role-based access for students, faculty, and administrators while ensuring timely notifications, analytics, and integration with academic databases for transparent and efficient academic management. UML DIAGRAMS
 
 # USE CASE DIAGRAM
+
+<img width="902" height="735" alt="image" src="https://github.com/user-attachments/assets/48a35c42-8cfa-4769-98fb-07610dcf984b" />
 
 A use case diagram is a graphical depiction of a user's possible interactions with a system. The use cases are represented by either circles or ellipses. The actors are often shown as stick figures.
 
 UML is the modeling toolkit that you can use to build your diagrams. Use cases are represented with a labeled oval shape.
 
 Stick figures represent actors in the process, and the actor's participation in the system is modeled with a line between the actor and use case.
+
 # UML use case diagrams are ideal for:
 
 Representing the goals of system-user interactions
@@ -39,13 +44,10 @@ Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
 
-
-
-
-
-
-
 # CLASS DIAGRAM
+
+<img width="900" height="631" alt="image" src="https://github.com/user-attachments/assets/8ba88f4e-5ffb-4a53-80a1-d1692f1ac561" />
+
 
 The Unified Modeling Language (UML) can help you model systems in various ways. One of the more popular types in UML is the class diagram. Popular
 
@@ -59,18 +61,19 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
-
-
 # COMMUNICTION DIAGRAM:
+
+<img width="911" height="773" alt="image" src="https://github.com/user-attachments/assets/d2676a6e-adda-40ca-a0f3-586628c1e508" />
+
 
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
-
-
-
 # PACKAGE DIAGRAM:
+
+<img width="862" height="502" alt="image" src="https://github.com/user-attachments/assets/4a35a08f-7f4b-4cf2-8149-d6947c704aaa" />
+
 
 Package diagrams are structural diagrams used to show the organization and arrangement of various model elements in the form of packages. A package is a grouping of related UML elements, such as diagrams, documents, classes, or even other packages. Each element is nested within the package, which is depicted as a file folder within the diagram, then arranged hierarchically within the diagram. Package diagrams are most commonly used to provide a visual
 
@@ -78,14 +81,10 @@ organization of the layered architecture within any UML classifier, such as a so
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
-
-
-
-
-
-
-
 # ACTIVITY DIAGRAM:
+
+<img width="671" height="767" alt="image" src="https://github.com/user-attachments/assets/c936dd71-003a-405b-ab03-3577f515db2e" />
+
 
 The Unified Modeling Language includes several subsets of diagrams, including structure diagrams, interaction diagrants, and behavior diagrams. Activity diagrams, along with use case and state machine diagrams, are considered behavior diagrams because they describe what must happen in the system being modeled.
 
@@ -97,16 +96,14 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
-
-
-
-
 # SEQUENCE DIAGRAM
+
+<img width="820" height="687" alt="image" src="https://github.com/user-attachments/assets/32d68380-51ba-45f2-85ae-b2e2252867db" />
+
 
 A sequence diagram is a type of intera jon diagram because it describes how- and in what order a group of objects works together. These diagrams are used by software developers and business professionals to understand requirements for
 
 a new system or to document an existing process. Sequence diagrams are sometimes known as event diagrams or event scenarios.
-
 
 # BENEFITS OF SEQUENCE DIAGRAM
 
@@ -118,12 +115,6 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
-
-
-
-
-
 # RESULT
 
 Thus the project to develop Course Reservation and Exam Registration system was developed using Star UML Software is done successfully.
-
